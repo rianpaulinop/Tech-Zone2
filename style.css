@@ -1,0 +1,380 @@
+/* Definição de variáveis CSS para facilitar mudanças de cor (Inspirado em cores vibrantes) */
+:root {
+    --primary-color: #ffe100; /* Amarelo Vibrante (Destaque principal) */
+    --secondary-color: #2b3940; /* Azul Escuro/Quase Preto (Header/Background) */
+    --background-color: #f1f1f1; /* Fundo principal claro (Contraste com produtos) */
+    --text-color: #333; /* Cor do texto escuro */
+    --card-bg: #fff; /* Fundo dos cards brancos */
+    --link-color: #007bff; /* Azul para links/botões secundários */
+}
+
+/* Estilos globais (Reset e Base) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    width: 95%;
+    max-width: 1280px; /* Maior largura para simular um marketplace */
+    margin: 0 auto;
+}
+
+/* --- 1. ESTILOS DO HEADER (Barra Superior) --- */
+.header {
+    background-color: var(--secondary-color);
+    padding: 15px 0 0 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.logo {
+    font-size: 2.2em;
+    color: var(--primary-color);
+    font-weight: 900;
+    cursor: pointer;
+}
+
+/* Barra de Pesquisa Estilizada (Diferencial) */
+.search-bar {
+    display: flex;
+    flex-grow: 1; /* Ocupa o máximo de espaço no centro */
+    max-width: 600px;
+    margin: 0 30px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 2px solid var(--primary-color);
+    border-right: none;
+    border-radius: 6px 0 0 6px;
+    font-size: 1em;
+    color: var(--text-color);
+}
+
+.search-bar button {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.search-bar button:hover {
+    background-color: #ffd700;
+}
+
+/* Links de Usuário */
+.user-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.user-nav li {
+    margin-left: 20px;
+}
+
+.user-nav a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.user-nav a:hover {
+    color: white;
+}
+
+/* --- 2. SUBMENU DE NAVEGAÇÃO --- */
+.main-nav-bar {
+    background-color: #3b4e57; /* Cor secundária mais escura */
+    padding: 10px 0;
+}
+
+.main-nav-bar .container {
+    display: flex;
+    gap: 30px;
+}
+
+.main-nav-bar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.2s;
+    padding: 5px 0;
+}
+
+.main-nav-bar a:hover {
+    color: var(--primary-color);
+}
+
+/* --- 3. CONTEÚDO PRINCIPAL --- */
+.main-content {
+    padding: 30px 0;
+    min-height: 75vh;
+}
+
+/* --- ESTILOS ESPECÍFICOS: HOME --- */
+.highlight-banner {
+    background-color: #007bff; /* Azul para contraste */
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.highlight-banner h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.product-section-title {
+    font-size: 1.8em;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 5px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Mais colunas (4-5) */
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+/* --- 4. CARD DE PRODUTO (Foco na Informação) --- */
+.product-card {
+    background-color: var(--card-bg);
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.2s, transform 0.2s;
+    cursor: pointer;
+    text-align: left;
+}
+
+.product-card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain; /* Melhor para eletrônicos, mostra o item inteiro */
+    padding: 10px;
+    background-color: #fff;
+}
+
+.product-info {
+    padding: 10px 12px;
+}
+
+.product-info p.price {
+    font-size: 1.5em;
+    font-weight: 900;
+    color: #00a650; /* Verde forte (Preço de destaque) */
+    margin-bottom: 5px;
+}
+
+.product-info h3 {
+    font-size: 0.95em;
+    color: var(--text-color);
+    height: 3.5em; /* Altura fixa para nomes longos (2 linhas) */
+    overflow: hidden;
+    margin-bottom: 5px;
+    line-height: 1.2;
+}
+
+.product-info small {
+    color: #888;
+    font-size: 0.8em;
+}
+
+/* --- 5. DETALHE DO PRODUTO --- */
+.product-detail {
+    display: flex;
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.detail-image-gallery {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-right: 30px;
+    border-right: 1px solid #eee;
+}
+
+.detail-image-gallery img {
+    max-width: 400px;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.detail-info {
+    flex: 2;
+    padding-left: 30px;
+}
+
+.detail-info h2 {
+    font-size: 2.5em;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+.detail-info .price {
+    font-size: 2.5em;
+    font-weight: 900;
+    color: #00a650;
+    margin-bottom: 20px;
+}
+
+.buy-btn {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 15px 30px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s;
+    margin-top: 15px;
+}
+
+.buy-btn:hover {
+    background-color: #ffd700;
+}
+
+#cart-message {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #00a650;
+    color: white;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+    display: none;
+}
+
+/* --- 6. CADASTRO --- */
+.register-form-section {
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group input {
+    border: 1px solid #ccc;
+    background-color: #fff;
+    color: var(--text-color);
+}
+
+.submit-button {
+    background-color: var(--link-color);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    width: 100%;
+}
+
+.submit-button:hover {
+    background-color: #0056b3;
+}
+
+/* --- 7. FOOTER E DATETIME --- */
+.footer {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.datetime-display {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 0.9em;
+}
+
+/* --- RESPONSIVIDADE BÁSICA --- */
+@media (max-width: 992px) {
+    .header-content {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .logo {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .search-bar {
+        margin: 10px 0;
+        max-width: 100%;
+        order: 3; /* Move a barra para baixo no mobile */
+    }
+    .user-nav {
+        order: 2;
+    }
+    .product-detail {
+        flex-direction: column;
+    }
+    .detail-image-gallery, .detail-info {
+        padding: 0;
+        border-right: none;
+        padding-bottom: 20px;
+    }
+}
+@media (max-width: 576px) {
+    .main-nav-bar .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .footer-content {
+        flex-direction: column;
+    }
+    .datetime-display {
+        margin-top: 5px;
+    }
+}

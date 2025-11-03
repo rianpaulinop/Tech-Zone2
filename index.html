@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ TechZone | O Seu Marketplace de Eletrônicos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <h1 class="logo" onclick="navigateTo('home')">TechZone⚡</h1>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar produtos, marcas e categorias..." aria-label="Buscar produtos">
+                <button class="search-btn">🔍</button>
+            </div>
+
+            <nav class="user-nav">
+                <ul>
+                    <li><a href="#" onclick="navigateTo('register')">Cadastre-se</a></li>
+                    <li><a href="#" onclick="alert('Funcionalidade de Carrinho (apenas visual)')">🛒 Carrinho</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="main-nav-bar">
+            <div class="container">
+                <a href="#" onclick="navigateTo('home')">Início</a>
+                <a href="#" onclick="navigateTo('products')">Catálogo Completo</a>
+                <a href="#" onclick="alert('Em Breve: Ofertas do Dia!')">Ofertas</a>
+                <a href="#" onclick="alert('Em Breve: Ajuda/Contato')">Ajuda</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="app-content" class="container main-content">
+        </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2025 TechZone Marketplace. Design Inspirado em E-commerce Moderno.</p>
+            <div id="live-datetime" class="datetime-display"></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
